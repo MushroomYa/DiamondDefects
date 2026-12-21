@@ -24,14 +24,6 @@ scripts/                      structure-generation code                    -> sc
   make_ci_cavity.py             generation of the initial interstitial defect centers
 ```
 
-## DFT settings
-
-VASP, PBE functional, PAW potential `PAW_PBE C 08Apr2002` (not redistributed, in accordance with the
-VASP license), plane-wave cutoff 550 eV, Γ-centred k-point spacing 0.2 Å⁻¹ (KSPACING = 0.2, i.e.
-3×3×3 for the 512-atom supercell), Gaussian smearing of 0.04 eV, and EDIFF = 10⁻⁶ eV.
-All calculations are spin-polarized (ISPIN = 2), starting from the VASP default initial moment of
-1 μB per atom without constraining the total moment. See `dataset/vasp_input/INCAR`.
-
 ## Citation
 
 If you use these data, models, or scripts, please cite:
