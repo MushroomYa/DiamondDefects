@@ -34,4 +34,18 @@ All calculations are spin-polarized (ISPIN = 2), starting from the VASP default 
 
 ## Citation
 
-If you use these data, models, or scripts, please cite the article above.
+If you use these data, models, or scripts, please cite:
+
+X. Chang, N. G. Cherati, A. Hashemi, M. Karttunen, Á. Gali, and T. Ala-Nissila,
+"Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond",
+arXiv:2606.19600 (2026). https://doi.org/10.48550/arXiv.2606.19600
+
+```bibtex
+@article{chang2026machine,
+  title   = {Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond},
+  author  = {Chang, Xiaoya and Cherati, Nima Ghafari and Hashemi, Arsalan and Karttunen, Mikko and Gali, {\'A}d{\'a}m and Ala-Nissila, Tapio},
+  journal = {arXiv preprint arXiv:2606.19600},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2606.19600}
+}
+```

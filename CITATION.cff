@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use these data, models, or scripts, please cite the article below."
+title: "DiamondDefects: DFT dataset, MLIP models, and defect structures for carbon self-interstitials in diamond"
+authors:
+  - family-names: Chang
+    given-names: Xiaoya
+  - family-names: Cherati
+    given-names: Nima Ghafari
+  - family-names: Hashemi
+    given-names: Arsalan
+  - family-names: Karttunen
+    given-names: Mikko
+  - family-names: Gali
+    given-names: Ádám
+  - family-names: Ala-Nissila
+    given-names: Tapio
+repository-code: "https://github.com/MushroomYa/DiamondDefects"
+preferred-citation:
+  type: article
+  title: "Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond"
+  authors:
+    - family-names: Chang
+      given-names: Xiaoya
+    - family-names: Cherati
+      given-names: Nima Ghafari
+    - family-names: Hashemi
+      given-names: Arsalan
+    - family-names: Karttunen
+      given-names: Mikko
+    - family-names: Gali
+      given-names: Ádám
+    - family-names: Ala-Nissila
+      given-names: Tapio
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2606.19600"
+    - type: url
+      value: "https://arxiv.org/abs/2606.19600"
