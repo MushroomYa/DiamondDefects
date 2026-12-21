@@ -6,6 +6,17 @@ self-interstitials in diamond, accompanying the article
 > X. Chang, N. G. Cherati, A. Hashemi, M. Karttunen, Á. Gali, and T. Ala-Nissila,
 > "Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond".
 
+<p align="center">
+  <img src="figures/mlip_overview.png" width="85%"><br>
+  <em>Dataset construction, descriptors, and validation of the GAP, NEP, and MACE potentials.</em>
+</p>
+
+<p align="center">
+  <img src="figures/defect_structures.png" width="85%"><br>
+  <em>C<sub>1</sub>&ndash;C<sub>8</sub> interstitial configurations obtained from MLIP-driven annealing
+  (lowercase: previously reported; uppercase: new in this work).</em>
+</p>
+
 ## Repository structure
 
 ```
@@ -21,6 +32,7 @@ structures/                   PBE-relaxed C1-C8 configurations (POSCAR)    -> st
   reported/<label>/POSCAR       16 previously reported configurations (C1a ... C6b)
   new/<label>/POSCAR            10 newly identified configurations (C2A ... C8A)
 scripts/                      structure-generation code                    -> scripts/README.md
+figures/                      figures shown in this README
   make_ci_cavity.py             generation of the initial interstitial defect centers
 ```
 
