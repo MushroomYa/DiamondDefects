@@ -1,0 +1,46 @@
+name: "MACE_model"
+model: "MACE"
+
+train_file: "train.ref.xyz"
+valid_file: 'test.ref.xyz'
+test_file: 'nima.ref.xyz'
+
+energy_weight: 10 
+forces_weight: 100
+virials_weight: 5 
+forces_key: "REF_forces"
+energy_key: "REF_energy"
+virials_key: "REF_virials"
+compute_forces: True
+#compute_virials: True
+#compute_stress: True
+
+config_type_weights:
+  Default: 1.0
+E0s: "average"
+
+hidden_irreps: "128x0e + 128x1o"
+r_max: 5.0
+
+batch_size: 8
+max_num_epochs: 1000
+eval_interval: 1
+
+ema: true
+ema_decay: 0.99 
+error_table: 'PerAtomRMSEstressvirials' 
+
+swa: true
+start_swa: 600
+swa_energy_weight: 100
+swa_forces_weight: 10 
+swa_virials_weight: 5
+
+amsgrad: true
+restart_latest: true
+num_workers: 0
+plot_frequency: 100
+
+device: "cuda" 
+seed: 2222
+distributed: true  # multi-GPU

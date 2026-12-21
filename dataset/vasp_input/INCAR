@@ -1,0 +1,25 @@
+SYSTEM = diamond
+PREC = Accurate
+
+ISYM = 0
+
+ISPIN = 2
+ISMEAR = 0       
+SIGMA = 0.04    
+
+ENCUT = 550
+EDIFF = 1e-6
+LASPH = .True.
+
+NELM = 100
+NELMIN = 6
+ALGO = Normal
+
+IBRION = -1
+ISIF = 2
+
+LWAVE = F 
+LCHARG = F
+
+NPAR = 8
+KSPACING = 0.2
