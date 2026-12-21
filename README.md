@@ -19,22 +19,39 @@ self-interstitials in diamond, accompanying the article
 
 ## Repository structure
 
+| Folder | Content | Details |
+|:--|:--|:--|
+| 📊 [`dataset/`](dataset) | DFT (PBE) reference data in extended XYZ format | [README](dataset/README.md) |
+| 🧠 [`models/`](models) | Final NEP and MACE interatomic potentials with training inputs | [README](models/README.md) |
+| 💎 [`structures/`](structures) | PBE-relaxed C<sub>1</sub>&ndash;C<sub>8</sub> interstitial configurations (POSCAR) | [README](structures/README.md) |
+| 🛠️ [`scripts/`](scripts) | Generation of the initial interstitial defect centers | [README](scripts/README.md) |
+
+<details>
+<summary><b>Full file tree</b></summary>
+
+```text
+DiamondDefects/
+├── dataset/
+│   ├── train.xyz.gz              # 2,033 configurations (training set)
+│   ├── test.xyz.gz               # 107 configurations (test set)
+│   ├── validation.xyz            # 16 relaxed defect structures (validation set)
+│   └── vasp_input/INCAR          # VASP settings of all reference calculations
+├── models/
+│   ├── NEP/
+│   │   ├── nep.txt               # NEP potential (GPUMD)
+│   │   └── nep.in                # training input
+│   └── MACE/
+│       ├── MACE_final.model      # MACE potential
+│       └── mace.yaml             # training input
+├── structures/
+│   ├── reported/<label>/POSCAR   # 16 previously reported configurations (C1a … C6b)
+│   └── new/<label>/POSCAR        # 10 newly identified configurations (C2A … C8A)
+├── scripts/
+│   └── make_ci_cavity.py         # initial interstitial defect centers
+└── figures/                      # figures shown in this README
 ```
-dataset/                      DFT reference data (extended XYZ)           -> dataset/README.md
-  train.xyz.gz                  2,033 configurations (training set)
-  test.xyz.gz                   107 configurations (test set)
-  validation.xyz                16 relaxed defect structures (validation set)
-  vasp_input/INCAR              VASP settings of all reference calculations
-models/                       final MLIPs                                  -> models/README.md
-  NEP/nep.txt, nep.in           NEP model (GPUMD) and training input
-  MACE/MACE_final.model, mace.yaml   MACE model and training input
-structures/                   PBE-relaxed C1-C8 configurations (POSCAR)    -> structures/README.md
-  reported/<label>/POSCAR       16 previously reported configurations (C1a ... C6b)
-  new/<label>/POSCAR            10 newly identified configurations (C2A ... C8A)
-scripts/                      structure-generation code                    -> scripts/README.md
-  make_ci_cavity.py             generation of the initial interstitial defect centers
-figures/                      figures shown in this README
-```
+
+</details>
 
 ## Citation
 
