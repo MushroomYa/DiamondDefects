@@ -7,12 +7,12 @@ self-interstitials in diamond, accompanying the article
 > "Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond".
 
 <p align="center">
-  <img src="figures/mlip_overview.png" width="85%"><br>
+  <img src="figures/mlip_overview.png" width="100%"><br>
   <em>Dataset construction, descriptors, and validation of the GAP, NEP, and MACE potentials.</em>
 </p>
 
 <p align="center">
-  <img src="figures/defect_structures.png" width="85%"><br>
+  <img src="figures/defect_structures.png" width="100%"><br>
   <em>C<sub>1</sub>&ndash;C<sub>8</sub> interstitial configurations obtained from MLIP-driven annealing
   (lowercase: previously reported; uppercase: new in this work).</em>
 </p>
