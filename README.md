@@ -24,26 +24,6 @@ scripts/                      structure-generation code                    -> sc
   make_ci_cavity.py             generation of the initial interstitial defect centers
 ```
 
-## Quick start
-
-```bash
-git clone https://github.com/MushroomYa/DiamondDefects.git
-cd DiamondDefects
-gunzip -k dataset/train.xyz.gz dataset/test.xyz.gz
-```
-
-```python
-from ase.io import read
-from mace.calculators import MACECalculator
-
-frames = read("dataset/train.xyz", index=":")          # 2,033 configurations
-print(frames[0].get_potential_energy(), frames[0].get_forces().shape)
-
-atoms = read("structures/new/C5A/POSCAR")               # PBE-relaxed C5A defect
-atoms.calc = MACECalculator(model_paths="models/MACE/MACE_final.model", device="cpu")
-print(atoms.get_potential_energy())
-```
-
 ## DFT settings
 
 VASP, PBE functional, PAW potential `PAW_PBE C 08Apr2002` (not redistributed, in accordance with the
