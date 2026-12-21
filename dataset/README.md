@@ -9,6 +9,10 @@
 
 The training and test files are gzip-compressed; decompress with `gunzip -k *.xyz.gz`.
 
+All reference data were computed with VASP and the PBE functional using the settings in
+`vasp_input/INCAR` and the PAW potential `PAW_PBE C 08Apr2002` (not redistributed, in accordance
+with the VASP license).
+
 ## Content
 
 The training and test sets together contain 2,140 configurations of pristine and defective diamond
