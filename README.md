@@ -32,8 +32,8 @@ structures/                   PBE-relaxed C1-C8 configurations (POSCAR)    -> st
   reported/<label>/POSCAR       16 previously reported configurations (C1a ... C6b)
   new/<label>/POSCAR            10 newly identified configurations (C2A ... C8A)
 scripts/                      structure-generation code                    -> scripts/README.md
-figures/                      figures shown in this README
   make_ci_cavity.py             generation of the initial interstitial defect centers
+figures/                      figures shown in this README
 ```
 
 ## Citation
